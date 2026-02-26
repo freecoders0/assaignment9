@@ -1,0 +1,149 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+    "image": "https://i.ibb.co.com/r2NCcDQ3/i1.jpg",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Winter Grooming & Paw Treatment",
+    "providerName": "CozyPets Grooming",
+    "providerEmail": "hello@cozypets.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Professional grooming with moisturizing paw balm and winter-safe shampoo.",
+    "image": "https://i.ibb.co.com/BHVcZj7G/i2.jpg",
+    "category": "Grooming"
+  }
+,
+
+
+  {
+    "serviceId": 3,
+    "serviceName": "Heated Pet Blanket Rental",
+    "providerName": "WarmNest Pets",
+    "providerEmail": "support@warmnest.com",
+    "price": 15,
+    "rating": 4.7,
+    "slotsAvailable": 7,
+    "description": "Rent soft, safe heated blankets to keep pets warm during extreme cold.",
+    "image": "https://i.ibb.co.com/fzdf754K/i3.jpg",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Winter Health Check-Up",
+    "providerName": "SnowVet Clinic",
+    "providerEmail": "care@snowvet.com",
+    "price": 40,
+    "rating": 4.9,
+    "slotsAvailable": 5,
+    "description": "Full winter health check-up including paw inspection, coat condition, and immunity boost.",
+    "image": "https://i.ibb.co.com/NnJ5JMC2/i4.jpg",
+    "category": "Health"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Pet Sauna & Warm Bath",
+    "providerName": "FrostFree Spa",
+    "providerEmail": "spa@frostfree.com",
+    "price": 28,
+    "rating": 4.8,
+    "slotsAvailable": 6,
+    "description": "Therapeutic warm bath session with mild sauna treatment for pets to relax in winter.",
+    "image": "https://i.ibb.co.com/wrjWLVmM/i5.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Winter Dog Walking (Short Route)",
+    "providerName": "ChillWalk Buddies",
+    "providerEmail": "walk@chillbuddies.com",
+    "price": 12,
+    "rating": 4.6,
+    "slotsAvailable": 10,
+    "description": "Safe short winter walks with protective paw-wear and monitoring.",
+    "image": "https://i.ibb.co.com/FkqjN0f9/Winter-Dog-Walk-Header-Image-Social-Featured.png",
+    "category": "Walking"
+  },
+  {
+    "serviceId": 7,
+    "serviceName": "Cold Weather Nutrition Plan",
+    "providerName": "PetDiet Masters",
+    "providerEmail": "info@petdiet.com",
+    "price": 20,
+    "rating": 4.9,
+    "slotsAvailable": 8,
+    "description": "Personalized nutrition guide to keep pets healthy and energetic in winter.",
+    "image": "https://i.ibb.co.com/sd8Jz3v9/i7.jpg",
+    "category": "Health"
+  },
+  {
+    "serviceId": 8,
+    "serviceName": "Emergency Winter Shelter Setup",
+    "providerName": "SafePaws Rescue",
+    "providerEmail": "help@safepaws.org",
+    "price": 35,
+    "rating": 4.8,
+    "slotsAvailable": 2,
+    "description": "Mobile team sets up a quick insulated shelter to protect pets from harsh cold.",
+    "image": "https://i.ibb.co.com/6G6mJR7/i8.jpg",
+    "category": "Safety"
+  },
+  {
+    "serviceId": 9,
+    "serviceName": "Warm Boots Fitting for Cats & Dogs",
+    "providerName": "CozyStep Store",
+    "providerEmail": "shop@cozystep.com",
+    "price": 18,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "Perfect fitting of soft, anti-slip warm boots to protect paws from winter frost.",
+    "image": "https://i.ibb.co.com/wh6kksqQ/i9.jpg",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 10,
+    "serviceName": "Winter Anxiety Relief Session",
+    "providerName": "CalmPets Therapy",
+    "providerEmail": "therapy@calmpets.com",
+    "price": 22,
+    "rating": 4.8,
+    "slotsAvailable": 4,
+    "description": "Gentle therapy session to help pets stay calm during cold storms and winter nights.",
+    "image": "https://i.ibb.co.com/7JC4cqQ2/free-photo-of-contemplative-dog-relaxing-indoors.jpg",
+    "category": "Therapy"
+  },
+  {
+    "serviceId": 11,
+    "serviceName": "Snow-Proof Pet House Cleaning",
+    "providerName": "IglooClean Team",
+    "providerEmail": "service@iglooclean.com",
+    "price": 27,
+    "rating": 4.6,
+    "slotsAvailable": 3,
+    "description": "Deep cleaning and insulation check of pet houses to ensure maximum warmth.",
+    "image": "https://i.ibb.co.com/4gfQWnYS/images.jpg",
+    "category": "Maintenance"
+  },
+  {
+    "serviceId": 12,
+    "serviceName": "Winter Pup Training Class",
+    "providerName": "FrostGuard Trainers",
+    "providerEmail": "train@frostguard.com",
+    "price": 30,
+    "rating": 4.9,
+    "slotsAvailable": 6,
+    "description": "Special winter training for pups including cold-weather walking and indoor discipline.",
+    "image": "https://i.ibb.co.com/FqJyMPMp/pexels-photo-14815030.jpg",
+    "category": "Training"
+  }
+]
