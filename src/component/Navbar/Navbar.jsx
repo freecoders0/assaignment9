@@ -42,7 +42,7 @@ const Nabbar = () => {
                 <NavLink to={"/services"}>service</NavLink>
               </li>
               <li>
-                <a>Item 3</a>
+                <NavLink to={"/profile"}>Profile</NavLink>
               </li>
             </ul>
           </div>
